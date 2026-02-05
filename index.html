@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body id="body">
+
+<header>
+    <h1>My Product Store <svg width="30" height="30" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" data-spm-anchor-id="a2a0e.tm80335142.dcart.i0.35e34076tPVoAC">
+          <path fill-rule="evenodd" clip-rule="evenodd" d="M4.51345 5H1.33325V3H6.15306L7.21972 8.33333H30.5315L27.5012 25H8.51345L4.51345 5ZM7.61972 10.3333L10.1531 23H25.832L28.135 10.3333H7.61972Z" fill="white"></path>
+          <path d="M11.9999 28C11.9999 28.7364 11.403 29.3333 10.6666 29.3333C9.93021 29.3333 9.33325 28.7364 9.33325 28C9.33325 27.2636 9.93021 26.6667 10.6666 26.6667C11.403 26.6667 11.9999 27.2636 11.9999 28Z" fill="white"></path>
+          <path d="M25.3333 29.3333C26.0696 29.3333 26.6666 28.7364 26.6666 28C26.6666 27.2636 26.0696 26.6667 25.3333 26.6667C24.5969 26.6667 23.9999 27.2636 23.9999 28C23.9999 28.7364 24.5969 29.3333 25.3333 29.3333Z" fill="white"></path>
+          </svg></h1>
+    <button class="m" onclick="toggleMode()">🌙 Light / Dark Mode</button>
+</header>
+
+<div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search products..." onkeyup="searchProduct()">
+    <button>Search</button>
+</div>
+
+<div class="categories">
+    <button onclick="filterCategory('all')">All</button>
+    <button onclick="filterCategory('phone')">Phones</button>
+    <button onclick="filterCategory('laptop')">Laptops</button>
+    <button onclick="filterCategory('accessory')">Accessories</button>
+</div>
+
+<div class="products">
+
+    <div class="product" data-category="phone">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfMznUz81M4fAioISKEnvRlHGmCYp6UCgwiA&s">
+        <h3>iPhone 15 Pro</h3>
+        <p class="price">$799</p>
+        <p>Apple smartphone</p>
+    </div>
+
+    <div class="product" data-category="phone">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoqoSN-hTfMYps67EzQS4FqVn39clJhI1i4g&s">
+        <h3>Samsung Galaxy s26 ultra</h3>
+        <p class="price">$789</p>
+        <p>Android flagship phone</p>
+    </div>
+
+    <div class="product" data-category="laptop">
+        <img src="https://static.webx.pk/files/83855/Images/dell-16-plus-2-in-1-laptop---16.0-inch-wuxga-fhd--touchscree-83855-2451335-190925104200156.webp">
+        <h3>Dell Laptop</h3>
+        <p class="price">$650</p>
+        <p>Office & gaming laptop</p>
+    </div>
+
+    <div class="product" data-category="accessory">
+        <img src="https://allmytech.pk/wp-content/uploads/2024/07/Sony-Headphone-ULT-WH-900-BPrice-In-Pakistan-Img2-min.webp">
+        <h3>Sony Headphones</h3>
+        <p class="price">$100</p>
+        <p>Noise cancelling headphones</p>
+    </div>
+
+</div>
+<div class="products">
+
+    <div class="product" data-category="phone">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvd3lSXybDEc72PJ58QNeTRre9JmximEIGsg&s">
+        <h3>iPhone 16</h3>
+        <p class="price">$899</p>
+        <p>Apple smartphone</p>
+    </div>
+
+    <div class="product" data-category="phone">
+    <img src="https://ng.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/64/6616814/2.jpg?9462">
+        <h3>Huawei Pura 80 Ultra</h3>
+        <p class="price">$899</p>
+        <p>Android flagship phone</p>
+    </div>
+
+    <div class="product" data-category="laptop">
+        <img src="https://static3.webx.pk/files/35368/Images/hp-450-g9-4-35368-2181186-280824065438275.png">
+        <h3>Hp Laptop</h3>
+        <p class="price">$820</p>
+        <p>Office & gaming laptop</p>
+    </div>
+
+    <div class="product" data-category="accessory">
+        <img src="https://www.bigw.com.au/medias/sys_master/images/images/hca/h49/117876896628766.jpg">
+        <h3>UBL Headphones</h3>
+        <p class="price">$120</p>
+        <p>Noise cancelling headphones</p>
+    </div>
+
+</div>
+<div class="products">
+
+    <div class="product" data-category="phone">
+        <img src="https://static.wixstatic.com/media/78dc0b_98992f60b57147a99846a1535a01aaa4~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg">
+        <h3>iPhone 17 Pro max</h3>
+        <p class="price">$999</p>
+        <p>Apple smartphone</p>
+    </div>
+
+    <div class="product" data-category="phone">
+        <img src="https://yesmobile.com.pk/wp-content/uploads/2024/09/OPPO-Reno-12F_5G.jpg">
+        <h3>OPPO Reno 12F</h3>
+        <p class="price">$680</p>
+        <p>Android flagship phone</p>
+    </div>
+
+    <div class="product" data-category="laptop">
+        <img src="https://cdn.mos.cms.futurecdn.net/v2/t:0,l:240,cw:1440,ch:1080,q:80,w:1440/mpb2yWzpmR2AxQrKNfUS2S.jpg">
+        <h3>Macbook pro</h3>
+        <p class="price">$950</p>
+        <p>Office & gaming laptop</p>
+    </div>
+
+    <div class="product" data-category="accessory">
+        <img src="https://ipowerresale.com/cdn/shop/files/media_4e84216b-4a8a-44ae-84f0-a180901b5bff.png?v=1761150271">
+        <h3>Airpods Max</h3>
+        <p class="price">$199</p>
+        <p>Noise cancelling headphones</p>
+    </div>
+
+</div>
+
+<footer>
+    <center><p>Copyright © 2026 My Store</p></center>
+    <h2>Customer Care</h2>
+    <ul>
+        <li>Help center</li>
+        <li>Contact Us</li>
+        <li>Shop</li>
+        <li>Purchase Protection</li>
+        <li>About us</li>
+        <li>Privacy policy</li>
+        <li>Terms & conditions</li>
+    </ul>
+    <div class="img1">
+    <img src="https://img.lazcdn.com/us/domino/7d216fe8-1bac-4ac9-81d3-072a9fbf32fc_PK-126-42.png" alt="">
+    <img src="https://img.lazcdn.com/us/domino/4812f06f-072d-45be-a930-640edf4caeee_PK-126-42.png" alt="">
+    <img src="https://img.lazcdn.com/us/domino/2db6633b-c83c-48b7-9f7d-1262ee87cc80_PK-126-42.png" alt="">
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

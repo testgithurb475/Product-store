@@ -1,0 +1,99 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f4f4f4;
+    transition: 0.3s;
+}
+
+.dark {
+    background: #222;
+    color: white;
+}
+
+.m{
+    background-color:teal;
+    border-radius: 40px;
+    color: black
+}
+
+header {
+    background: #333;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+header button {
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+.search-box {
+    text-align: center;
+    margin: 20px;
+}
+
+.search-box input {
+    padding: 10px;
+    width: 250px;
+}
+
+.categories {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.categories button {
+    padding: 8px 15px;
+    margin: 5px;
+    cursor: pointer;
+    border: none;
+    background: #333;
+    color: white;
+    border-radius: 5px;
+}
+
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.product {
+    background: white;
+    width: 250px;
+    margin: 15px;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 0 8px gray;
+    text-align: center;
+}
+
+.dark .product {
+    background: #444;
+}
+
+.product img {
+    width: 100%;
+}
+
+.price {
+    color: green;
+    font-weight: bold;
+}
+
+footer {
+    background: #333;
+    color: white;
+    padding: 10px;
+}
+
+.img1{
+    margin-left: 490px;
+}
+
+@media (max-width: 800px) {
+    .product {
+        width: 90%;
+    }
+}
